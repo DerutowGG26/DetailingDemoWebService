@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA DETAIL — Premium Auto Detailing Studio | Białystok</title>
+  <meta
+    name="description"
+    content="NOVA DETAIL is a boutique automotive detailing studio in Białystok, Poland. Precision paint correction, deep interior restoration, and ceramic paint protection."
+  >
+  <meta property="og:title" content="NOVA DETAIL — Premium Auto Detailing Studio | Białystok">
+  <meta
+    property="og:description"
+    content="Precision paint care, thorough interior detailing, and long-term ceramic protection in Białystok."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="assets/images/hero.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NOVA DETAIL — Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M5 19V5L19 19V5" stroke="#F4F4F2" stroke-width="2.2" stroke-linecap="square"/>
+            <circle cx="19" cy="19" r="2" fill="#C8A96E"/>
+          </svg>
+        </span>
+        <span class="brand__text">NOVA <span class="brand__accent">DETAIL</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services &amp; Pricing</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="#contact">Book an Appointment</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="nav-mobile__list">
+      <li><a class="nav-mobile__link is-active" href="index.html" aria-current="page">Home</a></li>
+      <li><a class="nav-mobile__link" href="services.html">Services &amp; Pricing</a></li>
+      <li><a class="nav-mobile__link" href="#portfolio">Portfolio</a></li>
+      <li><a class="nav-mobile__link" href="#reviews">Reviews</a></li>
+      <li><a class="nav-mobile__link" href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-mobile__meta">
+      <a class="btn btn--primary btn--full" href="#contact">Book an Appointment</a>
+      <a class="btn btn--secondary btn--full" href="services.html#calculator">Open Price Calculator</a>
+      <p>Białystok, Poland &bull; <a href="tel:+48000123456">+48 000 123 456</a></p>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- 4.2 Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          class="hero__img"
+          src="assets/images/hero.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Professional Auto Detailing &bull; Białystok</p>
+          <h1 class="hero__title" id="hero-heading">Perfection begins with the details.</h1>
+          <p class="hero__subtitle">
+            We restore vehicles to an exceptional finish. Precision paint care, thorough interior
+            restoration, and long-term surface protection tailored to every car.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="services.html">Explore Our Services</a>
+            <a class="btn btn--secondary" href="#portfolio">View Portfolio</a>
+          </div>
+
+          <div class="hero__specs" aria-label="Studio highlights">
+            <div class="hero-spec">
+              <span class="hero-spec__label">Location</span>
+              <span class="hero-spec__value">Białystok, Poland</span>
+            </div>
+            <div class="hero-spec">
+              <span class="hero-spec__label">Approach</span>
+              <span class="hero-spec__value">By Appointment Only</span>
+            </div>
+            <div class="hero-spec">
+              <span class="hero-spec__label">Transparent Estimates</span>
+              <span class="hero-spec__value">Interactive PLN Calculator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.3 Short Studio Introduction -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container intro-grid">
+        <figure class="intro-media">
+          <img
+            src="assets/images/workshop.jpg"
+            alt="NOVA DETAIL controlled lighting detailing studio bay in Białystok"
+            width="1200"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption class="intro-media__caption">Controlled-Lighting Studio Bay</figcaption>
+        </figure>
+
+        <div class="intro-copy">
+          <p class="eyebrow">About NOVA DETAIL</p>
+          <h2 class="section-title" id="about-heading">Methodical care built around each vehicle.</h2>
+          <p class="section-lead">
+            NOVA DETAIL is an appointment-based automotive detailing studio in Białystok focused on
+            measured craftsmanship rather than high-volume wash turnaround. Every vehicle enters a
+            clean, light-calibrated bay for an individual paint and interior assessment before any
+            work starts.
+          </p>
+          <p class="section-lead">
+            From pH-neutral hand washing and multi-stage decontamination to machine polishing and
+            ceramic protection, we select chemistry and tools matched to your clearcoat, trim, and
+            cabin materials so the finish lasts well beyond pickup day.
+          </p>
+
+          <ul class="intro-points">
+            <li class="intro-point">
+              <span class="intro-point__dot" aria-hidden="true"></span>
+              <span>Dedicated attention to seams, trim &amp; badges</span>
+            </li>
+            <li class="intro-point">
+              <span class="intro-point__dot" aria-hidden="true"></span>
+              <span>Professional pH-neutral detailing products</span>
+            </li>
+            <li class="intro-point">
+              <span class="intro-point__dot" aria-hidden="true"></span>
+              <span>Individual inspection per paint finish</span>
+            </li>
+            <li class="intro-point">
+              <span class="intro-point__dot" aria-hidden="true"></span>
+              <span>Long-term gloss &amp; surface protection</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.4 Services Preview -->
+    <section class="section section--surface" id="services-preview" aria-labelledby="services-preview-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__copy">
+            <p class="eyebrow">Core Services</p>
+            <h2 class="section-title" id="services-preview-heading">Focused treatments for exterior and cabin.</h2>
+            <p class="section-lead">
+              Four foundational detailing services with transparent starting prices in PLN. Combine
+              individual treatments or explore complete packages on our services page.
+            </p>
+          </div>
+          <a class="text-link" href="services.html#calculator">
+            Calculate your estimate
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="services-preview-grid">
+          <article class="service-card">
+            <div class="service-card__media">
+              <img
+                src="assets/images/service-01.jpg"
+                alt="Glossy dark automotive bodywork with fine detailing wash mist"
+                width="900"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Detailing Wash</h3>
+              <p class="service-card__desc">
+                Safe two-bucket exterior wash, gentle brushwork around emblems and crevices, wheel
+                barrel cleaning, and touch-safe drying.
+              </p>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <span class="service-card__price-label">Starting from</span>
+                  <span class="service-card__price-value num">120 PLN</span>
+                </div>
+                <a class="text-link" href="services.html#service-wash">Details <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img
+                src="assets/images/service-02.jpg"
+                alt="Detailed macro view of clean quilted dark leather car interior"
+                width="900"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Interior Detailing</h3>
+              <p class="service-card__desc">
+                Thorough cabin vacuuming, steam sanitization, upholstery cleaning, and matte
+                conditioning for leather and plastics.
+              </p>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <span class="service-card__price-label">Starting from</span>
+                  <span class="service-card__price-value num">300 PLN</span>
+                </div>
+                <a class="text-link" href="services.html#service-interior">Details <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img
+                src="assets/images/service-03.jpg"
+                alt="50/50 paint correction comparison showing restored mirror-black clarity"
+                width="900"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Paint Correction</h3>
+              <p class="service-card__desc">
+                Precision machine polishing to reduce wash swirls, haze, and light defects while
+                restoring crisp depth and reflection.
+              </p>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <span class="service-card__price-label">Starting from</span>
+                  <span class="service-card__price-value num">700 PLN</span>
+                </div>
+                <a class="text-link" href="services.html#service-correction">Details <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img
+                src="assets/images/service-04.jpg"
+                alt="Tight hydrophobic water beading on a ceramic-coated dark hood"
+                width="900"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Ceramic Coating</h3>
+              <p class="service-card__desc">
+                Durable chemical paint protection that deepens gloss, shields against UV and road
+                film, and simplifies routine washing.
+              </p>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <span class="service-card__price-label">Starting from</span>
+                  <span class="service-card__price-value num">1,200 PLN</span>
+                </div>
+                <a class="text-link" href="services.html#service-ceramic">Details <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-preview-cta">
+          <a class="btn btn--primary" href="services.html">View Full Offer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 Portfolio / Realizations -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__copy">
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title" id="portfolio-heading">Portfolio &amp; Detailing Projects</h2>
+            <p class="section-lead">
+              Browse sample detailing projects by discipline. Select any project to inspect a larger
+              preview.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter portfolio projects by category">
+            <button class="filter-btn is-active" type="button" data-filter-btn data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button class="filter-btn" type="button" data-filter-btn data-filter="paint-correction" aria-pressed="false">
+              Paint Correction
+            </button>
+            <button class="filter-btn" type="button" data-filter-btn data-filter="interior-detailing" aria-pressed="false">
+              Interior Detailing
+            </button>
+            <button class="filter-btn" type="button" data-filter-btn data-filter="paint-protection" aria-pressed="false">
+              Paint Protection
+            </button>
+          </div>
+        </div>
+
+        <p class="sr-only" id="gallery-status" aria-live="polite">Showing 8 projects in All.</p>
+
+        <div class="gallery-grid">
+          <article class="gallery-item" data-gallery-item data-category="paint-correction">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-01.jpg"
+              data-category-label="Paint Correction"
+              data-title="Porsche 911 Carrera 4S"
+              data-description="Multi-stage clearcoat refinement and gloss restoration in a calibrated inspection bay."
+            >
+              <img
+                src="assets/images/gallery/project-01.jpg"
+                alt="Porsche 911 Carrera 4S glossy dark coupe silhouette after paint correction"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Correction</span>
+                <span class="gallery-overlay__title">Porsche 911 Carrera 4S</span>
+                <span class="gallery-overlay__scope">Two-step polish &amp; gloss finish</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="paint-protection">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-02.jpg"
+              data-category-label="Paint Protection"
+              data-title="Audi RS6 Avant"
+              data-description="Full decontamination followed by high-solids ceramic paint coating and wheel protection."
+            >
+              <img
+                src="assets/images/gallery/project-02.jpg"
+                alt="Audi RS6 Avant hydrophobic ceramic beading finish on metallic dark paint"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Protection</span>
+                <span class="gallery-overlay__title">Audi RS6 Avant</span>
+                <span class="gallery-overlay__scope">Ceramic paint &amp; glass coating</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="interior-detailing">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-03.jpg"
+              data-category-label="Interior Detailing"
+              data-title="BMW M3 Competition"
+              data-description="Deep leather cleaning, seam detailing, satin protection, and full cabin sanitization."
+            >
+              <img
+                src="assets/images/gallery/project-03.jpg"
+                alt="BMW M3 Competition quilted dark leather cabin detail after interior restoration"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Interior Detailing</span>
+                <span class="gallery-overlay__title">BMW M3 Competition</span>
+                <span class="gallery-overlay__scope">Full leather &amp; cabin restoration</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="paint-correction">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-04.jpg"
+              data-category-label="Paint Correction"
+              data-title="Mercedes-AMG GT"
+              data-description="50/50 clearcoat inspection demonstrating swirl mark removal and restored optical clarity."
+            >
+              <img
+                src="assets/images/gallery/project-04.jpg"
+                alt="Mercedes-AMG GT 50/50 swirl removal paint correction comparison"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Correction</span>
+                <span class="gallery-overlay__title">Mercedes-AMG GT</span>
+                <span class="gallery-overlay__scope">50/50 swirl removal study</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="paint-protection">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-05.jpg"
+              data-category-label="Paint Protection"
+              data-title="Porsche Taycan 4S"
+              data-description="New-vehicle preparation with light finishing polish and hydrophobic ceramic protection."
+            >
+              <img
+                src="assets/images/gallery/project-05.jpg"
+                alt="Porsche Taycan 4S water-beading ceramic surface finish in deep navy metallic"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Protection</span>
+                <span class="gallery-overlay__title">Porsche Taycan 4S</span>
+                <span class="gallery-overlay__scope">New-car ceramic protection</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="interior-detailing">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-06.jpg"
+              data-category-label="Interior Detailing"
+              data-title="Range Rover Autobiography"
+              data-description="Gentle Nappa leather cleansing, carpet extraction, and UV-safe satin interior dressing."
+            >
+              <img
+                src="assets/images/gallery/project-06.jpg"
+                alt="Range Rover Autobiography quilted espresso leather detail after conditioning"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Interior Detailing</span>
+                <span class="gallery-overlay__title">Range Rover Autobiography</span>
+                <span class="gallery-overlay__scope">Nappa leather care &amp; dressing</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="paint-correction">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-07.jpg"
+              data-category-label="Paint Correction"
+              data-title="Audi R8 V10 Performance"
+              data-description="Precision polishing of exterior carbon fiber aero components and gloss trim."
+            >
+              <img
+                src="assets/images/gallery/project-07.jpg"
+                alt="Audi R8 V10 gloss carbon fiber weave clearcoat polished to crisp reflection"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Correction</span>
+                <span class="gallery-overlay__title">Audi R8 V10 Performance</span>
+                <span class="gallery-overlay__scope">Carbon trim &amp; clearcoat polish</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-gallery-item data-category="paint-protection">
+            <button
+              class="gallery-trigger"
+              type="button"
+              data-lightbox-trigger
+              data-full-src="assets/images/gallery/project-08.jpg"
+              data-category-label="Paint Protection"
+              data-title="BMW X5 M Competition"
+              data-description="Full exterior decontamination, one-step enhancement, and multi-layer ceramic sealant."
+            >
+              <img
+                src="assets/images/gallery/project-08.jpg"
+                alt="BMW X5 M Competition prepared under studio inspection lighting"
+                width="1000"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="gallery-overlay">
+                <span class="gallery-overlay__cat">Paint Protection</span>
+                <span class="gallery-overlay__title">BMW X5 M Competition</span>
+                <span class="gallery-overlay__scope">Ultimate protection package</span>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.6 Why Choose Us -->
+    <section class="section section--surface" id="why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Studio Standards</p>
+          <h2 class="section-title" id="why-us-heading">Why drivers trust NOVA DETAIL</h2>
+          <p class="section-lead">
+            Consistent outcomes come from disciplined preparation, honest recommendations, and
+            respect for every material on your car.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Individual Approach</h3>
+            <p class="pillar-card__desc">
+              Every car is assessed under color-matched inspection lighting before we recommend a
+              polishing pad, compound, or protection tier.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M9 3h6M10 3v5.5L5.2 17.6A2 2 0 0 0 7 20.5h10a2 2 0 0 0 1.8-2.9L14 8.5V3"/>
+                <path d="M8 14h8"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Professional Products</h3>
+            <p class="pillar-card__desc">
+              We use surface-safe, pH-balanced cleaners, clean plush microfibers, and proven ceramic
+              coatings without harsh silicone fillers.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3l8 4v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V7l8-4z"/>
+                <path d="M9 12.2l2 2 4-4.2"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Precision Execution</h3>
+            <p class="pillar-card__desc">
+              Controlled curing temperatures, unhurried work schedules, and paint-thickness checks
+              ensure safe and repeatable results.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3l2.3 5.7L20 11l-5.7 2.3L12 19l-2.3-5.7L4 11l5.7-2.3L12 3z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Attention to Every Detail</h3>
+            <p class="pillar-card__desc">
+              Door jambs, air vents, stitching, wheel barrels, and piano-black trim receive the same
+              care as the main painted panels.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.7 Customer Reviews (Explicitly Marked Demo Content) -->
+    <section class="section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__copy">
+            <p class="eyebrow">Client Feedback</p>
+            <h2 class="section-title" id="reviews-heading">Sample Client Impressions</h2>
+            <p class="section-lead">
+              Illustrative reviews demonstrating how customer feedback is presented on the studio
+              homepage.
+            </p>
+          </div>
+          <span class="demo-badge">Portfolio Demo &bull; Sample Reviews</span>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+              </div>
+              <span class="review-card__tag">Paint Correction</span>
+            </div>
+            <p class="review-card__quote">
+              &ldquo;Booked a one-step correction and ceramic coating for my black estate. The wash
+              swirls around the doors and bonnet are gone, and the studio walked me through simple
+              aftercare without any sales pressure.&rdquo;
+            </p>
+            <div class="review-card__author">
+              <span class="review-card__name">Marek</span>
+              <span class="review-card__sample">Sample review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+              </div>
+              <span class="review-card__tag">Interior Detailing</span>
+            </div>
+            <p class="review-card__quote">
+              &ldquo;The cabin looks factory-fresh again. Leather seats have a natural matte finish
+              instead of greasy shine, every vent is spotless, and the final invoice matched the
+              estimate discussed during drop-off.&rdquo;
+            </p>
+            <div class="review-card__author">
+              <span class="review-card__name">Karolina</span>
+              <span class="review-card__sample">Sample review</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2z"/></svg>
+              </div>
+              <span class="review-card__tag">Ceramic Coating</span>
+            </div>
+            <p class="review-card__quote">
+              &ldquo;Very clear communication from start to finish. Routine washing is noticeably
+              faster now that water and road grime rinse off easily. Clean workshop and punctual
+              handover.&rdquo;
+            </p>
+            <div class="review-card__author">
+              <span class="review-card__name">Tomasz</span>
+              <span class="review-card__sample">Sample review</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.8 Contact Section -->
+    <section class="section section--surface" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact &amp; Location</p>
+          <h2 class="section-title" id="contact-heading">Visit our studio in Białystok.</h2>
+          <p class="section-lead">
+            Have a question about paint condition, protection options, or scheduling? Call or email
+            to arrange a brief in-person vehicle inspection.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-item__label">Studio Address</span>
+              <p class="contact-item__value">ul. Przykładowa 14</p>
+              <span class="contact-item__sub">15-001 Białystok, Poland (Placeholder)</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__label">Phone</span>
+              <a class="contact-item__value num" href="tel:+48000123456">+48 000 123 456</a>
+              <span class="contact-item__sub">Direct studio line (Placeholder)</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__label">Email</span>
+              <a class="contact-item__value" href="mailto:hello@novadetail-demo.pl">hello@novadetail-demo.pl</a>
+              <span class="contact-item__sub">Quotes &amp; scheduling (Placeholder)</span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__label">Opening Hours</span>
+              <p class="contact-item__value num">Mon–Fri: 08:00 – 18:00</p>
+              <span class="contact-item__sub num">Sat: 09:00 – 14:00 &bull; Sun: Closed</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="contact-card" aria-label="Direct booking actions">
+          <div>
+            <p class="eyebrow">Schedule a Visit</p>
+            <h3 class="contact-card__title">Ready for an accurate quote?</h3>
+            <p class="contact-card__desc">
+              Use our interactive price calculator to build a tailored service list in seconds, or
+              contact the studio directly to book an inspection slot.
+            </p>
+          </div>
+
+          <div class="contact-card__actions">
+            <a class="btn btn--primary btn--full" href="services.html#calculator">Open Price Calculator</a>
+            <a class="btn btn--secondary btn--full" href="tel:+48000123456">Call +48 000 123 456</a>
+            <a
+              class="btn btn--ghost btn--full"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Bia%C5%82ystok,+Poland"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Białystok on Google Maps
+            </a>
+          </div>
+
+          <p class="contact-card__note">
+            Portfolio notice: NOVA DETAIL is a fictional business created for frontend demonstration.
+            Contact details above are placeholders.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NOVA DETAIL — Home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M5 19V5L19 19V5" stroke="#F4F4F2" stroke-width="2.2" stroke-linecap="square"/>
+                <circle cx="19" cy="19" r="2" fill="#C8A96E"/>
+              </svg>
+            </span>
+            <span class="brand__text">NOVA <span class="brand__accent">DETAIL</span></span>
+          </a>
+          <p class="footer-brand__desc">
+            Boutique automotive detailing studio in Białystok, Poland. Dedicated to safe paint care,
+            meticulous interior restoration, and durable ceramic protection.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="services.html#calculator">Price Calculator</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Studio Contact</h2>
+          <ul class="footer-links">
+            <li>ul. Przykładowa 14, Białystok</li>
+            <li><a href="tel:+48000123456">+48 000 123 456</a></li>
+            <li><a href="mailto:hello@novadetail-demo.pl">hello@novadetail-demo.pl</a></li>
+            <li>Mon–Fri: 08:00 – 18:00</li>
+            <li>Sat: 09:00 – 14:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> NOVA DETAIL. Fictional portfolio demonstration project.</p>
+        <p><a class="text-link" href="services.html">Explore Services &amp; Pricing <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightweight Accessible Portfolio Lightbox -->
+  <div
+    class="lightbox"
+    id="portfolio-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    aria-hidden="true"
+  >
+    <div class="lightbox__dialog">
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close preview">
+        &times;
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightbox-img" src="assets/images/gallery/project-01.jpg" alt="">
+        <figcaption class="lightbox__caption">
+          <div>
+            <p class="lightbox__cat" id="lightbox-cat"></p>
+            <h3 class="lightbox__title" id="lightbox-title">Project Preview</h3>
+            <p class="lightbox__desc" id="lightbox-desc"></p>
+          </div>
+          <div class="lightbox__nav" aria-label="Project navigation">
+            <button class="lightbox__nav-btn" type="button" data-lightbox-prev aria-label="Previous project">
+              &#8592;
+            </button>
+            <button class="lightbox__nav-btn" type="button" data-lightbox-next aria-label="Next project">
+              &#8594;
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</body>
+</html>

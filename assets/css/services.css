@@ -1,0 +1,749 @@
+/* ==========================================================================
+   NOVA DETAIL — Services, Pricing & Calculator Stylesheet
+   ========================================================================== */
+
+/* Page Hero */
+.page-hero {
+  padding-block: clamp(3.75rem, 7vw, 5.75rem) clamp(3rem, 6vw, 4.5rem);
+  background: radial-gradient(
+      circle at 82% 20%,
+      rgba(200, 169, 110, 0.08) 0%,
+      rgba(11, 12, 14, 0) 52%
+    ),
+    var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.page-hero__inner {
+  max-width: 720px;
+}
+
+.page-hero__title {
+  font-size: clamp(2.15rem, 4.5vw, 3.45rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+.page-hero__lead {
+  font-size: clamp(1rem, 1.35vw, 1.14rem);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1.85rem;
+}
+
+.page-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+/* ==========================================================================
+   Detailed Service Catalogue
+   ========================================================================== */
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.65rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color var(--t-base) var(--ease);
+}
+
+.catalog-card:hover {
+  border-color: var(--border-medium);
+}
+
+.catalog-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.catalog-card__code {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.catalog-card__title {
+  font-size: 1.2rem;
+}
+
+.catalog-card__price {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.catalog-card__price-from {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.catalog-card__price-val {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.catalog-card__desc {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 1.15rem;
+}
+
+.catalog-card__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.4rem;
+  flex: 1;
+}
+
+.catalog-card__benefits li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.89rem;
+  color: var(--text-primary);
+}
+
+.catalog-card__benefits li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.58rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+.catalog-card__footer {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.catalog-card__meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Service Packages
+   ========================================================================== */
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.package-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.package-card--featured {
+  border-color: var(--accent);
+  background: linear-gradient(
+      180deg,
+      rgba(200, 169, 110, 0.08) 0%,
+      rgba(24, 27, 33, 1) 34%
+    );
+  box-shadow: var(--shadow-card);
+}
+
+.package-card__badge {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  padding: 0.25rem 0.65rem;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.package-card__tier {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.55rem;
+}
+
+.package-card__name {
+  font-size: 1.45rem;
+  margin-bottom: 0.6rem;
+}
+
+.package-card__desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.package-card__price {
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.4rem;
+}
+
+.package-card__price-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.package-card__price-val {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.package-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 1.85rem;
+  flex: 1;
+}
+
+.package-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.package-card__check {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.pricing-footnote {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Interactive Price Calculator
+   ========================================================================== */
+
+.calculator-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: clamp(1.75rem, 3.5vw, 2.75rem);
+  align-items: start;
+}
+
+.calc-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.calc-step {
+  padding: clamp(1.35rem, 2.5vw, 1.85rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.calc-step fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.calc-step__legend {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  width: 100%;
+  margin-bottom: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.calc-step__num {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.calc-step__help {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.2rem;
+}
+
+.option-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.option-grid--4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.option-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.option-grid--services {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Accessible Selectable Card Control */
+.choice-card {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+.choice-card__input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.choice-card__box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 58px;
+  padding: 0.9rem 1rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  transition:
+    border-color var(--t-fast) var(--ease),
+    background-color var(--t-fast) var(--ease);
+}
+
+.choice-card:hover .choice-card__box {
+  border-color: var(--border-medium);
+  background-color: var(--bg-hover);
+}
+
+.choice-card__input:focus-visible + .choice-card__box {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.choice-card__input:checked + .choice-card__box {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.choice-card__main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.choice-card__indicator {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 0.14rem;
+  border: 1.5px solid var(--border-medium);
+  background-color: var(--bg-base);
+  display: grid;
+  place-items: center;
+  transition: border-color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+
+.choice-card__indicator--radio {
+  border-radius: 50%;
+}
+
+.choice-card__indicator--checkbox {
+  border-radius: 3px;
+}
+
+.choice-card__input:checked + .choice-card__box .choice-card__indicator {
+  border-color: var(--accent);
+  background-color: var(--accent);
+}
+
+.choice-card__input:checked + .choice-card__box .choice-card__indicator--radio::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-ink);
+}
+
+.choice-card__input:checked + .choice-card__box .choice-card__indicator--checkbox::after {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid var(--accent-ink);
+  border-bottom: 2px solid var(--accent-ink);
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+.choice-card__label {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.choice-card__sub {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.choice-card__meta {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Sticky Estimate Summary Panel */
+.calc-summary {
+  position: sticky;
+  top: calc(var(--header-height) + 1.5rem);
+  padding: clamp(1.5rem, 2.8vw, 2rem);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.calc-summary__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.25rem;
+}
+
+.calc-summary__title {
+  font-size: 1.18rem;
+}
+
+.calc-reset-btn {
+  padding: 0.35rem 0.7rem;
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+
+.calc-reset-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.calc-meta-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.15rem;
+}
+
+.calc-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.89rem;
+}
+
+.calc-row__label {
+  color: var(--text-secondary);
+}
+
+.calc-row__value {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-align: right;
+}
+
+.calc-services-block {
+  margin-bottom: 1.25rem;
+}
+
+.calc-services-block__title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.7rem;
+}
+
+.calc-selected-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.calc-selected-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.calc-selected-list__price {
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.calc-empty {
+  padding: 1.15rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-medium);
+  background-color: var(--bg-surface);
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.55;
+}
+
+.calc-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-block: 1.1rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.25rem;
+}
+
+.calc-total {
+  margin-bottom: 1.35rem;
+}
+
+.calc-total__label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.calc-total__range {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.calc-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.15rem;
+}
+
+.calc-disclaimer {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.is-hidden-panel {
+  display: none;
+}
+
+/* ==========================================================================
+   FAQ Accordion
+   ========================================================================== */
+
+.faq-list {
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.faq-item {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.faq-item.is-open {
+  border-color: var(--accent-border);
+}
+
+.faq-trigger {
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.15rem 1.4rem;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1.03rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-trigger:hover {
+  color: var(--accent);
+}
+
+.faq-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  transition: transform var(--t-base) var(--ease);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--t-base) var(--ease);
+}
+
+.faq-item.is-open .faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel__inner {
+  overflow: hidden;
+}
+
+.faq-panel__content {
+  padding: 0 1.4rem 1.35rem;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .calc-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 820px) {
+  .catalog-grid,
+  .option-grid--services,
+  .option-grid--3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .option-grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-card__header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .catalog-card__price {
+    text-align: left;
+  }
+
+  .catalog-card__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-hero__actions .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services, Pricing &amp; Calculator — NOVA DETAIL | Białystok</title>
+  <meta
+    name="description"
+    content="Transparent auto detailing services, packages, and an interactive PLN price calculator for NOVA DETAIL studio in Białystok, Poland."
+  >
+  <meta property="og:title" content="Services, Pricing &amp; Calculator — NOVA DETAIL">
+  <meta
+    property="og:description"
+    content="Explore detailing packages, individual service pricing in PLN, and estimate your treatment cost online."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="assets/images/workshop.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/services.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NOVA DETAIL — Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M5 19V5L19 19V5" stroke="#F4F4F2" stroke-width="2.2" stroke-linecap="square"/>
+            <circle cx="19" cy="19" r="2" fill="#C8A96E"/>
+          </svg>
+        </span>
+        <span class="brand__text">NOVA <span class="brand__accent">DETAIL</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link is-active" href="services.html" aria-current="page">Services &amp; Pricing</a></li>
+          <li><a class="nav-link" href="index.html#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="index.html#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="#calculator">Book an Appointment</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        data-nav-toggle
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="nav-mobile__list">
+      <li><a class="nav-mobile__link" href="index.html">Home</a></li>
+      <li><a class="nav-mobile__link is-active" href="services.html" aria-current="page">Services &amp; Pricing</a></li>
+      <li><a class="nav-mobile__link" href="index.html#portfolio">Portfolio</a></li>
+      <li><a class="nav-mobile__link" href="index.html#reviews">Reviews</a></li>
+      <li><a class="nav-mobile__link" href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-mobile__meta">
+      <a class="btn btn--primary btn--full" href="#calculator">Estimate Your Cost</a>
+      <a class="btn btn--secondary btn--full" href="index.html#contact">Contact Studio</a>
+      <p>Białystok, Poland &bull; <a href="tel:+48000123456">+48 000 123 456</a></p>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- 5.1 Page Hero -->
+    <section class="page-hero" aria-labelledby="services-page-heading">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="eyebrow">Services &amp; Transparent Pricing</p>
+          <h1 class="page-hero__title" id="services-page-heading">Our Services &amp; Pricing</h1>
+          <p class="page-hero__lead">
+            Explore our detailing treatments and select solutions tailored to your vehicle. All
+            starting prices are shown in PLN and can be combined directly in our interactive
+            estimator below.
+          </p>
+          <div class="page-hero__actions">
+            <a class="btn btn--primary" href="#calculator">Go to Price Calculator</a>
+            <a class="btn btn--secondary" href="#packages">View Service Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.2 Detailed Services -->
+    <section class="section" id="service-catalogue" aria-labelledby="catalogue-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Individual Treatments</p>
+          <h2 class="section-title" id="catalogue-heading">Detailed Service Catalogue</h2>
+          <p class="section-lead">
+            Every treatment can be scheduled individually or paired together. Click &ldquo;Add to
+            Calculator&rdquo; on any card to include it in your live cost estimate.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="catalog-card" id="service-wash">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">01 / EXTERIOR</span>
+                <h3 class="catalog-card__title">Detailing Wash</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">120 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Safe multi-stage exterior wash designed to lift road film without introducing micro-marring.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>pH-neutral pre-wash snow foam and two-bucket hand wash</li>
+              <li>Fine brushwork for grilles, badges, fuel flap, and window seals</li>
+              <li>Deep wheel face cleaning and warm-air touchless drying</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 1.5–2 hours</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="detailing-wash">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-decontamination">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">02 / PREPARATION</span>
+                <h3 class="catalog-card__title">Paint Decontamination</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">260 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Chemical and mechanical removal of embedded contaminants that regular washing leaves behind.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Tar, tree sap, and brake-dust iron fallout dissolution</li>
+              <li>Lubricated fine clay-bar treatment for glass-smooth clearcoat</li>
+              <li>Essential prep stage before waxing, polishing, or ceramic coating</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 3–4 hours</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="paint-decontamination">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-interior">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">03 / CABIN</span>
+                <h3 class="catalog-card__title">Interior Detailing</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">300 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Comprehensive deep cleaning and refreshment across seats, carpets, trim, and glass.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Thorough vacuuming, crevice blowing, and dry-steam sanitization</li>
+              <li>Gentle leather cleansing &amp; matte conditioning or fabric extraction</li>
+              <li>Anti-static UV dressing on dashboards, switches, and door panels</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 4–6 hours</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="interior-detailing">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-correction">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">04 / POLISHING</span>
+                <h3 class="catalog-card__title">One-Step Paint Correction</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">700 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Single-stage machine polishing tailored to significantly boost gloss and reduce visible wash defects.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Removes light oxidation, dull haze, and a majority of swirl marks</li>
+              <li>Noticeably sharpens metallic flake pop and reflection clarity</li>
+              <li>Includes panel degreasing and calibrated inspection lighting check</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 1–2 days</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="one-step-correction">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-ceramic">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">05 / PROTECTION</span>
+                <h3 class="catalog-card__title">Ceramic Coating</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">1,200 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Professional SiO2 ceramic paint protection applied in a clean, temperature-controlled studio.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Strong hydrophobic water beading and reduced dirt adhesion</li>
+              <li>Resistance against UV fading, road salt, and bird droppings</li>
+              <li>Deep liquid-glass gloss with easier maintenance washes</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 2 days (incl. cure)</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="ceramic-coating">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-headlights">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">06 / RESTORATION</span>
+                <h3 class="catalog-card__title">Headlight Restoration</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">150 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Optical resurfacing of yellowed, cloudy polycarbonate headlamp lenses for clarity and safety.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Multi-grit wet sanding and multi-stage lens polishing</li>
+              <li>Improves nighttime light output and front-end appearance</li>
+              <li>Sealed with UV-blocking protective coating against re-oxidation</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 1.5 hours (pair)</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="headlight-restoration">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-engine">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">07 / ENGINE BAY</span>
+                <h3 class="catalog-card__title">Engine Bay Cleaning</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">100 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Controlled, moisture-safe degreasing and satin dressing of under-hood plastics and hoses.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Careful masking of sensitive electronics and air intakes</li>
+              <li>Low-moisture agitation to lift oil mist and road dust</li>
+              <li>Non-greasy satin finish that repels dust buildup</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 1 hour</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="engine-bay-cleaning">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+
+          <article class="catalog-card" id="service-pet-hair">
+            <div class="catalog-card__header">
+              <div>
+                <span class="catalog-card__code">08 / SPECIALTY</span>
+                <h3 class="catalog-card__title">Pet Hair Removal</h3>
+              </div>
+              <div class="catalog-card__price">
+                <span class="catalog-card__price-from">Starting from</span>
+                <span class="catalog-card__price-val num">80 PLN</span>
+              </div>
+            </div>
+            <p class="catalog-card__desc">
+              Targeted extraction of stubborn pet hair woven deep into boot liners, carpets, and fabric seats.
+            </p>
+            <ul class="catalog-card__benefits">
+              <li>Specialized rubber and electrostatic brushes safe for upholstery</li>
+              <li>Detailed seat-track, trunk carpet, and seam hair removal</li>
+              <li>Ideal add-on alongside Interior Detailing</li>
+            </ul>
+            <div class="catalog-card__footer">
+              <span class="catalog-card__meta">Approx. 1–1.5 hours</span>
+              <button class="btn btn--ghost btn--sm" type="button" data-add-service="pet-hair-removal">
+                Add to Calculator
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">
+          Note: All prices listed above are illustrative demonstration values for a standard small
+          vehicle in good condition. Final pricing is confirmed after an in-person inspection.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5.3 Service Packages -->
+    <section class="section section--surface" id="packages" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Curated Bundles</p>
+          <h2 class="section-title" id="packages-heading">Service Packages</h2>
+          <p class="section-lead">
+            Three structured tiers covering routine maintenance, full seasonal renewal, and
+            long-term paint protection.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <span class="package-card__tier">Tier 01</span>
+            <h3 class="package-card__name">BASIC PACKAGE</h3>
+            <p class="package-card__desc">
+              For drivers who want to keep a well-cared-for vehicle consistently clean and sharp.
+            </p>
+            <div class="package-card__price">
+              <span class="package-card__price-label">Starting from</span>
+              <span class="package-card__price-val num">250 PLN</span>
+            </div>
+            <ul class="package-card__list">
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Safe exterior detailing wash &amp; contactless drying</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Wheel face, caliper &amp; tire dressing</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Basic interior vacuuming, dust wipe &amp; glass cleaning</span>
+              </li>
+            </ul>
+            <a
+              class="btn btn--secondary btn--full"
+              href="mailto:hello@novadetail-demo.pl?subject=NOVA%20DETAIL%20%E2%80%94%20Basic%20Package%20Inquiry&amp;body=Hello%20NOVA%20DETAIL%20team%2C%0A%0AI%20am%20interested%20in%20the%20BASIC%20PACKAGE%20(starting%20from%20250%20PLN).%0A%0AVehicle%20make%20%26%20model%3A%0APreferred%20date%3A"
+            >
+              Inquire About Basic
+            </a>
+          </article>
+
+          <article class="package-card package-card--featured">
+            <span class="package-card__badge">Recommended</span>
+            <span class="package-card__tier">Tier 02</span>
+            <h3 class="package-card__name">PREMIUM PACKAGE</h3>
+            <p class="package-card__desc">
+              For owners seeking a thorough visual refresh inside and out with added gloss protection.
+            </p>
+            <div class="package-card__price">
+              <span class="package-card__price-label">Starting from</span>
+              <span class="package-card__price-val num">650 PLN</span>
+            </div>
+            <ul class="package-card__list">
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Full exterior wash &amp; chemical/clay paint decontamination</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Deep interior detailing, steam cleaning &amp; matte conditioning</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Paintwork finishing sealant for enhanced depth and beading</span>
+              </li>
+            </ul>
+            <a
+              class="btn btn--primary btn--full"
+              href="mailto:hello@novadetail-demo.pl?subject=NOVA%20DETAIL%20%E2%80%94%20Premium%20Package%20Inquiry&amp;body=Hello%20NOVA%20DETAIL%20team%2C%0A%0AI%20am%20interested%20in%20the%20PREMIUM%20PACKAGE%20(starting%20from%20650%20PLN).%0A%0AVehicle%20make%20%26%20model%3A%0APreferred%20date%3A"
+            >
+              Inquire About Premium
+            </a>
+          </article>
+
+          <article class="package-card">
+            <span class="package-card__tier">Tier 03</span>
+            <h3 class="package-card__name">ULTIMATE PACKAGE</h3>
+            <p class="package-card__desc">
+              For comprehensive paint restoration and durable multi-year ceramic protection.
+            </p>
+            <div class="package-card__price">
+              <span class="package-card__price-label">Starting from</span>
+              <span class="package-card__price-val num">1,500 PLN</span>
+            </div>
+            <ul class="package-card__list">
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Complete multi-stage exterior wash &amp; decontamination</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>One-step machine paint correction under inspection lights</span>
+              </li>
+              <li>
+                <span class="package-card__check" aria-hidden="true">&#10003;</span>
+                <span>Professional ceramic paint protection &amp; aftercare guide</span>
+              </li>
+            </ul>
+            <a
+              class="btn btn--secondary btn--full"
+              href="mailto:hello@novadetail-demo.pl?subject=NOVA%20DETAIL%20%E2%80%94%20Ultimate%20Package%20Inquiry&amp;body=Hello%20NOVA%20DETAIL%20team%2C%0A%0AI%20am%20interested%20in%20the%20ULTIMATE%20PACKAGE%20(starting%20from%201%2C500%20PLN).%0A%0AVehicle%20make%20%26%20model%3A%0APreferred%20date%3A"
+            >
+              Inquire About Ultimate
+            </a>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">
+          Package prices are illustrative starting estimates in PLN and vary by vehicle size and
+          condition.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5.4 Interactive Price Calculator -->
+    <section class="section" id="calculator" aria-labelledby="calculator-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Interactive Estimator</p>
+          <h2 class="section-title" id="calculator-heading">Detailing Price Calculator</h2>
+          <p class="section-lead">
+            Choose your vehicle size, select one or more services, and indicate current vehicle
+            condition to calculate an estimated price range in PLN immediately.
+          </p>
+        </div>
+
+        <div class="calculator-layout">
+          <form class="calc-controls" id="price-calculator-form" novalidate>
+            <!-- Step 1: Vehicle Category -->
+            <div class="calc-step">
+              <fieldset>
+                <legend class="calc-step__legend">
+                  <span class="calc-step__num">01</span>
+                  <span>Vehicle Category</span>
+                </legend>
+                <p class="calc-step__help">
+                  Larger bodywork and cabin surface area require additional labor and product volume.
+                </p>
+
+                <div class="option-grid option-grid--4">
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleSize" value="compact" checked>
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Compact / Small Car</span>
+                          <span class="choice-card__sub">Hatchback, city coupe</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.00</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleSize" value="sedan">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Sedan / Estate</span>
+                          <span class="choice-card__sub">Saloon, touring, fastback</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.15</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleSize" value="suv">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">SUV</span>
+                          <span class="choice-card__sub">Crossover, mid-size SUV</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.30</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleSize" value="large-suv">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Large SUV / Van</span>
+                          <span class="choice-card__sub">Full-size SUV, 7-seater, van</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.45</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Step 2: Select Services -->
+            <div class="calc-step">
+              <fieldset>
+                <legend class="calc-step__legend">
+                  <span class="calc-step__num">02</span>
+                  <span>Select Services</span>
+                </legend>
+                <p class="calc-step__help">
+                  Select as many detailing treatments as needed. Base prices adjust automatically by
+                  size and condition.
+                </p>
+
+                <div class="option-grid option-grid--services">
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="detailing-wash">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Detailing Wash</span>
+                      </span>
+                      <span class="choice-card__meta num">120 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="paint-decontamination">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Paint Decontamination</span>
+                      </span>
+                      <span class="choice-card__meta num">260 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="interior-detailing">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Interior Detailing</span>
+                      </span>
+                      <span class="choice-card__meta num">300 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="one-step-correction">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">One-Step Paint Correction</span>
+                      </span>
+                      <span class="choice-card__meta num">700 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="ceramic-coating">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Ceramic Coating</span>
+                      </span>
+                      <span class="choice-card__meta num">1,200 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="headlight-restoration">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Headlight Restoration</span>
+                      </span>
+                      <span class="choice-card__meta num">150 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="engine-bay-cleaning">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Engine Bay Cleaning</span>
+                      </span>
+                      <span class="choice-card__meta num">100 PLN</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="checkbox" name="services" value="pet-hair-removal">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--checkbox" aria-hidden="true"></span>
+                        <span class="choice-card__label">Pet Hair Removal</span>
+                      </span>
+                      <span class="choice-card__meta num">80 PLN</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Step 3: Vehicle Condition -->
+            <div class="calc-step">
+              <fieldset>
+                <legend class="calc-step__legend">
+                  <span class="calc-step__num">03</span>
+                  <span>Vehicle Condition</span>
+                </legend>
+                <p class="calc-step__help">
+                  Selecting the current condition helps estimate the extra preparation and cleaning
+                  time required before finishing.
+                </p>
+
+                <div class="option-grid option-grid--3">
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleCondition" value="good" checked>
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Good Condition</span>
+                          <span class="choice-card__sub">Regularly maintained</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.00</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleCondition" value="moderate">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Moderate Condition</span>
+                          <span class="choice-card__sub">Everyday wear &amp; grime</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.10</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input class="choice-card__input" type="radio" name="vehicleCondition" value="heavy">
+                    <span class="choice-card__box">
+                      <span class="choice-card__main">
+                        <span class="choice-card__indicator choice-card__indicator--radio" aria-hidden="true"></span>
+                        <span>
+                          <span class="choice-card__label">Heavily Soiled</span>
+                          <span class="choice-card__sub">Heavy stains or fallout</span>
+                        </span>
+                      </span>
+                      <span class="choice-card__meta num">&times;1.20</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+          </form>
+
+          <!-- Sticky Live Estimate Summary -->
+          <aside class="calc-summary" aria-label="Estimated cost summary" aria-live="polite">
+            <div class="calc-summary__header">
+              <h3 class="calc-summary__title">Estimate Summary</h3>
+              <button class="calc-reset-btn" id="calc-reset-btn" type="button">Clear Selection</button>
+            </div>
+
+            <div class="calc-meta-rows">
+              <div class="calc-row">
+                <span class="calc-row__label">Vehicle category</span>
+                <span class="calc-row__value num" id="summary-size">Compact / Small Car (&times;1.00)</span>
+              </div>
+              <div class="calc-row">
+                <span class="calc-row__label">Condition</span>
+                <span class="calc-row__value num" id="summary-condition">Good Condition (&times;1.00)</span>
+              </div>
+            </div>
+
+            <div class="calc-services-block">
+              <p class="calc-services-block__title">Selected Services</p>
+              <div class="calc-empty" id="summary-empty">
+                Select at least one service on the left to calculate your estimated price range.
+              </div>
+              <ul class="calc-selected-list" id="summary-services-list"></ul>
+            </div>
+
+            <div class="is-hidden-panel" id="summary-results">
+              <div class="calc-breakdown">
+                <div class="calc-row">
+                  <span class="calc-row__label">Base price</span>
+                  <span class="calc-row__value num" id="summary-base">0 PLN</span>
+                </div>
+                <div class="calc-row">
+                  <span class="calc-row__label">Applied multipliers</span>
+                  <span class="calc-row__value num" id="summary-multipliers">&times;1.00 size &bull; &times;1.00 condition</span>
+                </div>
+              </div>
+
+              <div class="calc-total">
+                <span class="calc-total__label">Approximate Estimate (&plusmn;10%)</span>
+                <p class="calc-total__range num" id="summary-range">Estimated cost: 0–0 PLN</p>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <a
+                class="btn btn--primary btn--full"
+                id="calc-quote-btn"
+                href="mailto:hello@novadetail-demo.pl?subject=NOVA%20DETAIL%20%E2%80%94%20Detailing%20Quote%20Request"
+                aria-disabled="true"
+              >
+                Request an Exact Quote
+              </a>
+              <a class="btn btn--secondary btn--full" href="tel:+48000123456">
+                Call Studio: +48 000 123 456
+              </a>
+            </div>
+
+            <p class="calc-disclaimer">
+              The stated amount is indicative only. The final price depends on the actual condition
+              of the vehicle and will be confirmed after an in-person inspection.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 FAQ Accordion -->
+    <section class="section section--surface" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2 class="section-title" id="faq-heading">Common questions before booking</h2>
+          <p class="section-lead">
+            Practical details about turnaround times, appointments, ceramic durability, and pricing.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                data-faq-trigger
+                id="faq-btn-1"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+              >
+                <span>How long does a full vehicle detailing take?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  A detailing wash takes around 1.5 to 2 hours, while full interior detailing
+                  typically requires 4 to 6 hours. Services involving machine paint correction and
+                  ceramic coating usually take 1.5 to 3 working days to allow thorough preparation,
+                  polishing, and controlled studio curing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                data-faq-trigger
+                id="faq-btn-2"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span>Do I need to book an appointment in advance?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Yes. We work by appointment so each vehicle receives uninterrupted attention in a
+                  clean bay. You are welcome to call or email ahead to arrange a quick 10-minute
+                  inspection before confirming a booking date.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                data-faq-trigger
+                id="faq-btn-3"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span>How long does a ceramic coating last?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Depending on the coating tier, annual mileage, and wash habits, a professional
+                  ceramic coating typically performs for 2 to 5 years. Periodic safe hand washes and
+                  an annual decontamination maintenance visit help keep hydrophobic performance at
+                  its best.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                data-faq-trigger
+                id="faq-btn-4"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span>Do you detail all vehicle types and paint finishes?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  We work on daily drivers, sports cars, classic vehicles, SUVs, and vans across
+                  solid, metallic, pearlescent, and matte factory finishes. Matte paints receive
+                  dedicated non-gloss cleaning and protection products rather than machine polishing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                data-faq-trigger
+                id="faq-btn-5"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+              >
+                <span>Does the final price depend on vehicle size and condition?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Yes. Larger vehicles have more exterior clearcoat and interior surface area, and
+                  heavily contaminated paint or soiled upholstery require extra preparation time.
+                  Our calculator above gives an honest starting range, and we always confirm the
+                  exact total before beginning work.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NOVA DETAIL — Home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M5 19V5L19 19V5" stroke="#F4F4F2" stroke-width="2.2" stroke-linecap="square"/>
+                <circle cx="19" cy="19" r="2" fill="#C8A96E"/>
+              </svg>
+            </span>
+            <span class="brand__text">NOVA <span class="brand__accent">DETAIL</span></span>
+          </a>
+          <p class="footer-brand__desc">
+            Boutique automotive detailing studio in Białystok, Poland. Dedicated to safe paint care,
+            meticulous interior restoration, and durable ceramic protection.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="#calculator">Price Calculator</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Studio Contact</h2>
+          <ul class="footer-links">
+            <li>ul. Przykładowa 14, Białystok</li>
+            <li><a href="tel:+48000123456">+48 000 123 456</a></li>
+            <li><a href="mailto:hello@novadetail-demo.pl">hello@novadetail-demo.pl</a></li>
+            <li>Mon–Fri: 08:00 – 18:00</li>
+            <li>Sat: 09:00 – 14:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> NOVA DETAIL. Fictional portfolio demonstration project.</p>
+        <p><a class="text-link" href="index.html#contact">Book an Inspection <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
